@@ -7,6 +7,9 @@ about:
     - icon: github
       text: GitHub
       href: https://github.com/sierrabrthlmr
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/sierra-birthelmer-91a918224/
 ---
 
 *Graduate Student in Psychology*

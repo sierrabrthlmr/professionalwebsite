@@ -27,6 +27,9 @@ website:
       - icon: github
         href: https://github.com/sierrabrthlmr
         aria-label: GitHub
+      - icon: linkedin
+        href: https://www.linkedin.com/in/YOUR-PROFILE/
+        aria-label: LinkedIn
 
 format:
   html:
