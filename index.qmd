@@ -10,6 +10,12 @@ about:
     - icon: linkedin
       text: LinkedIn
       href: https://www.linkedin.com/in/sierra-birthelmer-91a918224/
+    - icon: mortarboard
+      text: Google Scholar
+      href: https://scholar.google.com/citations?hl=en&user=ZEOLk78AAAAJ
+    - icon: envelope
+      text: Email
+      href: mailto:sbirthel@psych.ubc.ca
 ---
 
 *Graduate Student in Psychology*

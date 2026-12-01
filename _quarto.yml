@@ -30,6 +30,12 @@ website:
       - icon: linkedin
         href: https://www.linkedin.com/in/YOUR-PROFILE/
         aria-label: LinkedIn
+      - icon: mortarboard
+        href: https://scholar.google.com/citations?hl=en&user=ZEOLk78AAAAJ
+        aria-label: Google Scholar
+      - icon: envelope
+        href: mailto:sbirthel@psych.ubc.ca
+        aria-label: Email
 
 format:
   html:
