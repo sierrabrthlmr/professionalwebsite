@@ -1,11 +1,33 @@
 ---
-title: "professionalwebsite"
+title: "Sierra Birthelmer"
+about:
+  template: jolla
+  image: images/IMG_4057.JPG
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/sierrabrthlmr
 ---
 
-This is a Quarto website.
+*Graduate Student in Psychology*
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+The University of British Columbia
 
-```{r}
-1 + 1
-```
+## About Me
+
+I am a PhD student in the Department of Psychology at the University of British Columbia. My research focuses on relationships, health, and aging. I am particularly interested in how couples navigate chronic illness together and how everyday relationship processes shape individual and relational well-being.
+
+## Education
+
+**PhD in Psychology** 
+The University of British Columbia | In progress
+
+**Master of Arts in Psychology (MA)**
+The University of British Columbia | 2026
+
+**Continuing Education Certificate, Applied Clinical Research**
+McMaster University | 2024
+
+**Bachelor of Arts in Psychology (BA)**
+The University of Guelph | 2023
+

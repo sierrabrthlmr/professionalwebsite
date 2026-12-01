@@ -1,1 +1,88 @@
-/* css styles */
+/* Website colour palette */
+
+:root {
+  --sage: #536B59;
+  --soft-sage: #829785;
+  --pale-sage: #DCE5DA;
+  --cream: #FAF8F3;
+  --charcoal: #303830;
+}
+
+/* General website appearance */
+
+body {
+  background-color: var(--cream);
+  color: var(--charcoal);
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+/* Navigation bar */
+
+.navbar {
+  background-color: var(--sage) !important;
+}
+
+.navbar-title,
+.navbar-brand,
+.navbar .nav-link {
+  color: var(--cream) !important;
+}
+
+.navbar .nav-link:hover {
+  color: var(--pale-sage) !important;
+}
+
+/* Headings */
+
+h1, h2, h3, h4 {
+  color: var(--sage);
+  font-weight: 600;
+}
+
+h2 {
+  border-bottom: 1px solid var(--pale-sage);
+  padding-bottom: 8px;
+  margin-top: 35px;
+}
+
+/* Hyperlinks */
+
+a {
+  color: var(--sage);
+}
+
+a:hover {
+  color: #344B3A;
+}
+
+/* Homepage profile picture */
+
+.about-image {
+  border: 4px solid var(--pale-sage);
+}
+
+/* Homepage social links */
+
+.about-link {
+  color: var(--sage) !important;
+  border-color: var(--soft-sage) !important;
+}
+
+.about-link:hover {
+  background-color: var(--pale-sage);
+}
+
+/* Paragraph spacing */
+
+p {
+  margin-bottom: 1.2em;
+}
+
+/* Text selection */
+
+::selection {
+  background-color: var(--pale-sage);
+  color: var(--charcoal);
+}

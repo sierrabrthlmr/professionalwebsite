@@ -1,13 +1,32 @@
 project:
   type: website
   output-dir: docs
+  render:
+    - index.qmd
+    - publications.qmd
+    - conferences.qmd
+    - awards.qmd
+    - courses.qmd
 
 website:
-  title: "professionalwebsite"
+  title: "Sierra Birthelmer"
+  search: true
   navbar:
     left:
       - href: index.qmd
         text: Home
+      - href: publications.qmd
+        text: Publications
+      - href: conferences.qmd
+        text: Conference Presentations
+      - href: awards.qmd
+        text: Awards & Honours
+      - href: courses.qmd
+        text: Graduate Coursework
+    right:
+      - icon: github
+        href: https://github.com/sierrabrthlmr
+        aria-label: GitHub
 
 format:
   html:
@@ -15,7 +34,5 @@ format:
       - cosmo
       - brand
     css: styles.css
-    toc: true
 
-
-
+editor: source

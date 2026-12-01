@@ -1,9 +1,121 @@
 [
   {
+    "objectID": "courses.html",
+    "href": "courses.html",
+    "title": "Graduate Coursework",
+    "section": "",
+    "text": "STAT 545B – Exploratory Data Analysis (UBC)"
+  },
+  {
+    "objectID": "courses.html#current-courses",
+    "href": "courses.html#current-courses",
+    "title": "Graduate Coursework",
+    "section": "",
+    "text": "STAT 545B – Exploratory Data Analysis (UBC)"
+  },
+  {
+    "objectID": "courses.html#past-courses",
+    "href": "courses.html#past-courses",
+    "title": "Graduate Coursework",
+    "section": "Past Courses",
+    "text": "Past Courses\n\nPSYC 549 – Master’s Thesis (UBC)\nPSYC 504 – Special Topics in Health Psychology (UBC)\nPSYC 546 – Seminar in Quantitative Psychology: Multilevel Modeling (UBC)\nPSYC 501 – Health Psychology (UBC)\nSTAT 545A – Exploratory Data Analysis (UBC)\nPSYC 503 – Biological Basis of Health Psychology (UBC)\nPSYC 546 – Seminar in Quantitative Psychology: Regression (UBC)\nPSYC 545 – Advanced Statistics (UBC)"
+  },
+  {
+    "objectID": "conferences.html",
+    "href": "conferences.html",
+    "title": "Conference Presentations",
+    "section": "",
+    "text": "Sierra Birthelmer, Theresa Pauly, Elizabeth Zambrano Garza, Rachel A. Murphy, Maureen C. Ashe, Kenneth Madden, Denis Gerstorf, Wolfgang Linden, & Christiane A. Hoppmann (November 2026). Pain in Partnership: Daily Interdependence of Pain and Socioemotional Well-Being in Couples. Symposium presentation, Gerontological Society of America 2026 Scientific Meeting, National Harbor, USA.\nSierra Birthelmer, Elizabeth Zambrano Garza, Rachel A. Murphy, Kenneth M. Madden, Wolfgang Linden, Maureen C. Ashe, Jennifer Jakobi, Anita DeLongis, Denis Gerstorf, & Christiane A. Hoppmann (October 2026). Pain in Partnerships: A Comparison of Daily Interdependence of Pain and Socioemotional Well-Being in Couples vs. Non-Romantic Partnerships. Poster presentation, Canadian Association on Gerontology 2026 Scientific Meeting, Charlottetown, Canada."
+  },
+  {
+    "objectID": "conferences.html#section",
+    "href": "conferences.html#section",
+    "title": "Conference Presentations",
+    "section": "",
+    "text": "Sierra Birthelmer, Theresa Pauly, Elizabeth Zambrano Garza, Rachel A. Murphy, Maureen C. Ashe, Kenneth Madden, Denis Gerstorf, Wolfgang Linden, & Christiane A. Hoppmann (November 2026). Pain in Partnership: Daily Interdependence of Pain and Socioemotional Well-Being in Couples. Symposium presentation, Gerontological Society of America 2026 Scientific Meeting, National Harbor, USA.\nSierra Birthelmer, Elizabeth Zambrano Garza, Rachel A. Murphy, Kenneth M. Madden, Wolfgang Linden, Maureen C. Ashe, Jennifer Jakobi, Anita DeLongis, Denis Gerstorf, & Christiane A. Hoppmann (October 2026). Pain in Partnerships: A Comparison of Daily Interdependence of Pain and Socioemotional Well-Being in Couples vs. Non-Romantic Partnerships. Poster presentation, Canadian Association on Gerontology 2026 Scientific Meeting, Charlottetown, Canada."
+  },
+  {
+    "objectID": "conferences.html#section-1",
+    "href": "conferences.html#section-1",
+    "title": "Conference Presentations",
+    "section": "2025",
+    "text": "2025\nSierra Birthelmer, Juhyeong Lee, Elizabeth Zambrano Garza, Yoonseok Choi, Klaus Rothermund, Carsten Wrosch, Denis Gerstorf, & Christiane A. Hoppmann (November 2025). Waking Up Younger Together: Subjective Sleep Quality is Linked to Younger Subjective Age in Older Couples. Poster presentation, Gerontological Society of America 2025 Scientific Meeting, Boston, USA.\nSierra Birthelmer, Theresa Pauly, Elizabeth Zambrano Garza, Rachel A. Murphy, Maureen C. Ashe, Kenneth Madden, Denis Gerstorf, Wolfgang Linden, & Christiane A. Hoppmann (October 2025). Daily Impact of Anger and Sadness on Relationship Satisfaction: The Moderating Role of Partner Intimacy. Poster presentation, Canadian Association on Gerontology 2025 Scientific Meeting, Montreal, Canada.\nSierra Birthelmer, Theresa Pauly, Elizabeth Zambrano Garza, Maureen C. Ashe, Kenneth Madden, Denis Gerstorf, & Christiane A. Hoppmann (May 2025). How Daily Life Dynamics of Stress and Influence Shape Relationship Satisfaction in Individuals Living with the Effects of a Stroke. Poster presentation, Society for Ambulatory Assessment 2025 Scientific Meeting, Leuven, Belgium."
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "professionalwebsite",
+    "title": "Sierra Birthelmer",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites.\n\n1 + 1\n\n[1] 2"
+    "text": "Graduate Student in Psychology\nThe University of British Columbia"
+  },
+  {
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Sierra Birthelmer",
+    "section": "About Me",
+    "text": "About Me\nI am a PhD student in the Department of Psychology at the University of British Columbia. My research focuses on relationships, health, and aging. I am particularly interested in how couples navigate chronic illness together and how everyday relationship processes shape individual and relational well-being."
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Sierra Birthelmer",
+    "section": "Education",
+    "text": "Education\nPhD in Psychology The University of British Columbia | In progress\nMaster of Arts in Psychology (MA) The University of British Columbia | 2026\nContinuing Education Certificate, Applied Clinical Research McMaster University | 2024\nBachelor of Arts in Psychology (BA) The University of Guelph | 2023"
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "Birthelmer, S., Zambrano Garza, E., Pauly, T., et al. (2026). Daily anger and sadness undermine relationship satisfaction after a stroke with spousal post-stroke intimacy as a protective factor. Communications Psychology. https://doi.org/10.1038/s44271-026-00544-2\nZambrano Garza, E., Choi, Y., Lee, J., Birthelmer, S., Wrosch, C., Rothermund, K., Gerstorf, D., & Hoppmann, C. A. (in press). Feeling young and old together: Daily subjective age in a dyadic context. International Journal of Behavioral Development.\nBirthelmer, S., Zambrano Garza, E., Pauly, T., Murphy, R. A., Ashe, M. C., Madden, K. M., Linden, W., Gerstorf, D., DeLongis, A., & Hoppmann, C. A. (2025). Daily stress-influence dynamics predict relationship satisfaction in post-stroke couples. Frontiers in Psychology, 16, Article 1659945. https://doi.org/10.3389/fpsyg.2025.1659945"
+  },
+  {
+    "objectID": "publications.html#peer-reviewed-publications",
+    "href": "publications.html#peer-reviewed-publications",
+    "title": "Publications",
+    "section": "",
+    "text": "Birthelmer, S., Zambrano Garza, E., Pauly, T., et al. (2026). Daily anger and sadness undermine relationship satisfaction after a stroke with spousal post-stroke intimacy as a protective factor. Communications Psychology. https://doi.org/10.1038/s44271-026-00544-2\nZambrano Garza, E., Choi, Y., Lee, J., Birthelmer, S., Wrosch, C., Rothermund, K., Gerstorf, D., & Hoppmann, C. A. (in press). Feeling young and old together: Daily subjective age in a dyadic context. International Journal of Behavioral Development.\nBirthelmer, S., Zambrano Garza, E., Pauly, T., Murphy, R. A., Ashe, M. C., Madden, K. M., Linden, W., Gerstorf, D., DeLongis, A., & Hoppmann, C. A. (2025). Daily stress-influence dynamics predict relationship satisfaction in post-stroke couples. Frontiers in Psychology, 16, Article 1659945. https://doi.org/10.3389/fpsyg.2025.1659945"
+  },
+  {
+    "objectID": "publications.html#thesis",
+    "href": "publications.html#thesis",
+    "title": "Publications",
+    "section": "Thesis",
+    "text": "Thesis\nBirthelmer, S. (2026). How daily life dynamics of stress and influence shape relationship satisfaction in couples living with the effects of a stroke [Master’s thesis, The University of British Columbia]. UBC Open Collections"
+  },
+  {
+    "objectID": "publications.html#published-conference-abstracts",
+    "href": "publications.html#published-conference-abstracts",
+    "title": "Publications",
+    "section": "Published Conference Abstracts",
+    "text": "Published Conference Abstracts\nBirthelmer, S., Lee, J., Garza, E. Z., Choi, Y., Rothermund, K., Wrosch, C., Gerstorf, D., & Hoppmann, C. (2025). Waking up younger together: Better sleep quality is linked to a younger subjective age in older couples. Innovation in Aging, 9(Suppl. 2), igaf122.3106. https://doi.org/10.1093/geroni/igaf122.3106"
+  },
+  {
+    "objectID": "awards.html",
+    "href": "awards.html",
+    "title": "Awards & Honours",
+    "section": "",
+    "text": "Four-Year Fellowship Award\nThe University of British Columbia\nFaculty of Arts Graduate Award\nThe University of British Columbia\nPresident’s Academic Excellence Initiative PhD Award\nThe University of British Columbia"
+  },
+  {
+    "objectID": "awards.html#section",
+    "href": "awards.html#section",
+    "title": "Awards & Honours",
+    "section": "",
+    "text": "Four-Year Fellowship Award\nThe University of British Columbia\nFaculty of Arts Graduate Award\nThe University of British Columbia\nPresident’s Academic Excellence Initiative PhD Award\nThe University of British Columbia"
+  },
+  {
+    "objectID": "awards.html#section-1",
+    "href": "awards.html#section-1",
+    "title": "Awards & Honours",
+    "section": "2025–2026",
+    "text": "2025–2026\nExcellence in Health Psychology MA Research Award\nThe University of British Columbia\nDepartment Fellowship\nThe University of British Columbia\nElizabeth Young Lacey Scholarship\nThe University of British Columbia"
+  },
+  {
+    "objectID": "awards.html#section-2",
+    "href": "awards.html#section-2",
+    "title": "Awards & Honours",
+    "section": "2024–2025",
+    "text": "2024–2025\nCanada Graduate Scholarship – Master’s (CGS-M)\nSocial Sciences and Humanities Research Council (SSHRC)\nFaculty of Arts Graduate Award\nThe University of British Columbia"
   }
 ]
