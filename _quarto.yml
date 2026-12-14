@@ -56,5 +56,8 @@ format:
       - cosmo
       - brand
     css: styles.css
+    include-in-header:
+      text: |
+        <meta name="google-site-verification" content="bvEBNI-A5CILDD77Mz2Jr9g9ApoERnmxgbja3Q26yHI" />
 
 editor: source
