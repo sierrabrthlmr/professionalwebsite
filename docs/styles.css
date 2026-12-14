@@ -86,3 +86,55 @@ p {
   background-color: var(--pale-sage);
   color: var(--charcoal);
 }
+
+/* Graduate coursework tables */
+
+.course-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.course-table thead th {
+  background-color: #DCE5DA;
+  color: #536B59;
+  font-weight: 600;
+  padding: 12px;
+}
+
+.course-table tbody td {
+  padding: 12px;
+  border-bottom: 1px solid #DCE5DA;
+}
+
+.course-table tbody tr:hover {
+  background-color: #EFF3ED;
+}
+
+.course-table a {
+  color: #536B59;
+  font-weight: 600;
+}
+
+/* Research interests callout */
+
+.callout.callout-style-simple {
+  background-color: #EFF3ED;
+  border-left: 4px solid #829785;
+  border-radius: 6px;
+  padding: 15px 20px;
+}
+
+.callout.callout-style-simple .callout-title {
+  color: #536B59;
+  font-weight: 600;
+}
+
+.callout.callout-style-simple .callout-body {
+  color: #303830;
+}
+
+/* Override the default blue callout border */
+
+div.callout-note.callout {
+  border-left: 5px solid #829785 !important;
+}

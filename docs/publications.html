@@ -6,6 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="Peer-reviewed journal articles, research publications, and graduate thesis work.">
 
 <title>Publications – Sierra Birthelmer</title>
 <style>
@@ -36,6 +37,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<link href="./images/favicon.png" rel="icon" type="image/png">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
@@ -77,6 +79,9 @@ ul.task-list li input[type="checkbox"] {
 
 
 <link rel="stylesheet" href="styles.css">
+<meta property="og:title" content="Publications – Sierra Birthelmer">
+<meta property="og:description" content="Peer-reviewed journal articles, research publications, and graduate thesis work.">
+<meta property="og:site_name" content="Sierra Birthelmer">
 </head>
 
 <body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
@@ -100,20 +105,35 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Home</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link active" href="./publications.html" aria-current="page"> 
-<span class="menu-text">Publications</span></a>
+    <a class="nav-link" href="./news.html"> 
+<span class="menu-text">News &amp; Updates</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./conferences.html"> 
-<span class="menu-text">Conference Presentations</span></a>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-research" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Research</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-research">    
+        <li>
+    <a class="dropdown-item" href="./research.html">
+ <span class="dropdown-text">Research Overview</span></a>
   </li>  
+        <li>
+    <a class="dropdown-item" href="./publications.html">
+ <span class="dropdown-text">Publications</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./conferences.html">
+ <span class="dropdown-text">Conference Presentations</span></a>
+  </li>  
+    </ul>
+  </li>
   <li class="nav-item">
     <a class="nav-link" href="./awards.html"> 
 <span class="menu-text">Awards &amp; Honours</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./courses.html"> 
-<span class="menu-text">Graduate Coursework</span></a>
+<span class="menu-text">Courses</span></a>
   </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
@@ -168,6 +188,11 @@ ul.task-list li input[type="checkbox"] {
 <h1 class="title">Publications</h1>
 </div>
 
+<div>
+  <div class="description">
+    Peer-reviewed journal articles, research publications, and graduate thesis work.
+  </div>
+</div>
 
 
 <div class="quarto-title-meta">
@@ -177,7 +202,7 @@ ul.task-list li input[type="checkbox"] {
     <div>
     <div class="quarto-title-meta-heading">Modified</div>
     <div class="quarto-title-meta-contents">
-      <p class="date-modified">December 1, 2026</p>
+      <p class="date-modified">December 14, 2026</p>
     </div>
   </div>
     
@@ -279,7 +304,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/sierrabrthlmr\.github\.io\/professionalwebsite\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

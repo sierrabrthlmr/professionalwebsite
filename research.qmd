@@ -1,0 +1,18 @@
+---
+title: "Research Overview"
+listing:
+  contents:
+    - publications.qmd
+    - conferences.qmd
+  type: table
+  fields: [title, description]
+  sort-ui: false
+  filter-ui: false
+  categories: false
+page-layout: article
+toc: false
+---
+
+My research focuses on close relationships, health, and aging, 
+with a particular interest in how everyday interpersonal 
+processes shape individual and relational well-being.

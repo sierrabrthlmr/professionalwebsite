@@ -7,22 +7,35 @@ project:
     - conferences.qmd
     - awards.qmd
     - courses.qmd
+    - news.qmd
+    - "posts/**/*.qmd"
+    - research.qmd
 
 website:
   title: "Sierra Birthelmer"
+  favicon: images/favicon.png
+  site-url: https://sierrabrthlmr.github.io/professionalwebsite/
+  description: "Sierra Birthelmer is a PhD student in Psychology at the University of British Columbia researching close relationships, health, and aging."
   search: true
+  open-graph: true
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - href: publications.qmd
-        text: Publications
-      - href: conferences.qmd
-        text: Conference Presentations
+      - href: news.qmd
+        text: News & Updates
+      - text: Research
+        menu:
+          - href: research.qmd
+            text: Research Overview
+          - href: publications.qmd
+            text: Publications
+          - href: conferences.qmd
+            text: Conference Presentations
       - href: awards.qmd
         text: Awards & Honours
       - href: courses.qmd
-        text: Graduate Coursework
+        text: Courses
     right:
       - icon: github
         href: https://github.com/sierrabrthlmr

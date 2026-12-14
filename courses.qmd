@@ -1,27 +1,33 @@
 ---
 title: "Graduate Coursework"
-date-modified: 2026-12-01
+date-modified: 2026-12-14
 toc: true
 toc-title: "On this page"
 ---
+
 ## Current Courses
 
-- [STAT 545B – Exploratory Data Analysis](https://stat545.stat.ubc.ca/) (UBC)
+::: {.course-table}
+
+| Course Code | Course Title | Institution |
+|:---|:---|:---|
+| [STAT 545B](https://ubc-stat.github.io/stat545/?utm_source=chatgpt.com) | Exploratory Data Analysis | UBC |
+
+:::
 
 ## Past Courses
 
-- [PSYC 549 – Master's Thesis](https://vancouver.calendar.ubc.ca/course-descriptions/courses/psycv-549-masters-thesis) (UBC)
+::: {.course-table}
 
-- [PSYC 504 – Special Topics in Health Psychology](https://vancouver.calendar.ubc.ca/course-descriptions/courses/psycv-504-special-topics-health-psychology) (UBC)
+| Course Code | Course Title | Institution |
+|:---|:---|:---|
+| [PSYC 549](https://vancouver.calendar.ubc.ca/course-descriptions/courses/psycv-549-masters-thesis) | Master's Thesis | UBC |
+| [PSYC 504](https://vancouver.calendar.ubc.ca/course-descriptions/courses/psycv-504-special-topics-health-psychology) | Special Topics in Health Psychology | UBC |
+| [PSYC 546](https://vancouver.calendar.ubc.ca/course-descriptions/courses/psycv-546-seminar-quantitative-psychology) | Seminar in Quantitative Psychology: Multilevel Modeling | UBC |
+| [PSYC 501](https://vancouver.calendar.ubc.ca/course-descriptions/courses/psycv-501-health-psychology) | Health Psychology | UBC |
+| [STAT 545A](https://ubc-stat.github.io/stat545/?utm_source=chatgpt.com) | Exploratory Data Analysis | UBC |
+| [PSYC 503](https://vancouver.calendar.ubc.ca/course-descriptions/courses/psycv-503-biological-basis-health-psychology) | Biological Basis of Health Psychology | UBC |
+| [PSYC 546](https://vancouver.calendar.ubc.ca/course-descriptions/courses/psycv-546-seminar-quantitative-psychology) | Seminar in Quantitative Psychology: Regression | UBC |
+| [PSYC 545](https://vancouver.calendar.ubc.ca/course-descriptions/courses/psycv-545-advanced-statistics) | Advanced Statistics | UBC |
 
-- [PSYC 546 – Seminar in Quantitative Psychology: Multilevel Modeling](https://vancouver.calendar.ubc.ca/course-descriptions/courses/psycv-546-seminar-quantitative-psychology) (UBC)
-
-- [PSYC 501 – Health Psychology](https://vancouver.calendar.ubc.ca/course-descriptions/courses/psycv-501-health-psychology) (UBC)
-
-- [STAT 545A – Exploratory Data Analysis](https://stat545.stat.ubc.ca/) (UBC)
-
-- [PSYC 503 – Biological Basis of Health Psychology](https://vancouver.calendar.ubc.ca/course-descriptions/courses/psycv-503-biological-basis-health-psychology) (UBC)
-
-- [PSYC 546 – Seminar in Quantitative Psychology: Regression](https://vancouver.calendar.ubc.ca/course-descriptions/courses/psycv-546-seminar-quantitative-psychology) (UBC)
-
-- [PSYC 545 – Advanced Statistics](https://vancouver.calendar.ubc.ca/course-descriptions/courses/psycv-545-advanced-statistics) (UBC)
+:::

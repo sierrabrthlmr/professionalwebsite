@@ -1,0 +1,109 @@
+---
+title: "News & Updates"
+page-layout: article
+title-block-banner: false
+toc: false
+---
+
+Recent research, conference experiences, and academic milestones.
+
+```{=html}
+<div class="news-filter">
+  <label for="category-filter">Filter by category:</label>
+  <select id="category-filter">
+    <option value="all">All Updates</option>
+    <option value="milestones">Academic Milestones</option>
+    <option value="conferences">Conferences</option>
+    <option value="publications">Publications</option>
+    <option value="awards">Awards &amp; Honours</option>
+  </select>
+</div>
+```
+
+---
+
+::::: {.news-post data-category="milestones"}
+
+{{< include posts/master-grad/_content.qmd >}}
+
+:::::
+
+::::: {.news-post data-category="conferences"}
+
+{{< include posts/gsa-2026/_content.qmd >}}
+
+:::::
+
+::::: {.news-post data-category="publications"}
+
+{{< include posts/pubmed/_content.qmd >}}
+
+:::::
+
+::::: {.news-post data-category="conferences"}
+
+{{< include posts/cag-2026/_content.qmd >}}
+
+:::::
+
+::::: {.news-post data-category="publications"}
+
+{{< include posts/commu-psyc2026/_content.qmd >}}
+
+:::::
+
+::::: {.news-post data-category="awards"}
+
+{{< include posts/awards2026/_content.qmd >}}
+
+:::::
+
+::::: {.news-post data-category="milestones"}
+
+{{< include posts/PhD/_content.qmd >}}
+
+:::::
+
+::::: {.news-post data-category="awards"}
+
+{{< include posts/healthaward/_content.qmd >}}
+
+:::::
+
+::::: {.news-post data-category="awards"}
+
+{{< include posts/awards2025/_content.qmd >}}
+
+:::::
+
+::::: {.news-post data-category="milestones"}
+
+{{< include posts/thesis/_content.qmd >}}
+
+:::::
+
+::::: {.news-post data-category="publications"}
+
+{{< include posts/frontiers/_content.qmd >}}
+
+:::::
+
+::::: {.news-post data-category="awards"}
+
+{{< include posts/awards2024/_content.qmd >}}
+
+:::::
+
+```{=html}
+<script>
+document.getElementById("category-filter").addEventListener("change", function() {
+  const category = this.value;
+
+  document.querySelectorAll(".news-post").forEach(function(post) {
+    post.style.display =
+      category === "all" || post.dataset.category === category
+      ? "" : "none";
+  });
+});
+</script>
+```

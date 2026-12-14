@@ -1,31 +1,31 @@
 ---
-title: "Professional Website"
+title: "Sierra Birthelmer | Professional Academic Website"
 author: "Sierra Birthelmer"
 output: github_document
 ---
 
 ## Overview
 
-This repository contains the source files for my professional
-academic website, created using Quarto as part of STAT 545B
-at the University of British Columbia.
+This repository contains the source files for my professional academic website, created using Quarto as part of STAT 545B at the University of British Columbia.
 
 ## About the Website
 
-My website provides an overview of my academic background
-and research interests in relationships, health, and aging.
+My website provides an overview of my academic background and research interests in close relationships, health, and aging.
 
 The website includes:
 
-- Academic biography and education
+- Academic biography, research interests, and education
+- News and updates, including conference experiences, publications, awards, and academic milestones
+- Research overview
 - Publications
 - Conference presentations
 - Awards and honours
 - Graduate coursework
+- Professional contact information and academic profiles
 
 ## Website Link
 
-[Visit my professional website](https://sierrabrthlmr.github.io/)
+[Visit my professional academic website](https://sierrabrthlmr.github.io/professionalwebsite/)
 
 ## Tools Used
 
@@ -33,5 +33,6 @@ The website includes:
 - Quarto
 - Markdown
 - CSS
+- HTML and JavaScript
 - Git and GitHub
 - GitHub Pages

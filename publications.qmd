@@ -1,5 +1,6 @@
 ---
 title: "Publications"
+description: "Peer-reviewed journal articles, research publications, and graduate thesis work."
 date-modified: last-modified
 toc: true
 toc-title: "On this page"

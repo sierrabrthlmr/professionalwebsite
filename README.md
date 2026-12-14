@@ -1,4 +1,4 @@
-Professional Website
+Sierra Birthelmer \| Professional Academic Website
 ================
 Sierra Birthelmer
 
@@ -11,19 +11,24 @@ British Columbia.
 ## About the Website
 
 My website provides an overview of my academic background and research
-interests in relationships, health, and aging.
+interests in close relationships, health, and aging.
 
 The website includes:
 
-- Academic biography and education
+- Academic biography, research interests, and education
+- News and updates, including conference experiences, publications,
+  awards, and academic milestones
+- Research overview
 - Publications
 - Conference presentations
 - Awards and honours
 - Graduate coursework
+- Professional contact information and academic profiles
 
 ## Website Link
 
-[Visit my professional website](https://sierrabrthlmr.github.io/)
+[Visit my professional academic
+website](https://sierrabrthlmr.github.io/professionalwebsite/)
 
 ## Tools Used
 
@@ -31,5 +36,6 @@ The website includes:
 - Quarto
 - Markdown
 - CSS
+- HTML and JavaScript
 - Git and GitHub
 - GitHub Pages

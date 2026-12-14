@@ -1,5 +1,6 @@
 ---
 title: "Conference Presentations"
+description: "Research presented at national and international conferences, including posters and symposium presentations."
 date-modified: 2026-12-01
 toc: true
 toc-title: "On this page"
